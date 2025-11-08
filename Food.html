@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Nigerian Food</title>
+  <link rel="icon" href="suya-beef-served-with-a-bowl-of-spicy-nutty-rub.jpg">
+  <style>
+    body {
+      margin: 0;
+      background-image: linear-gradient(to bottom left, lightgreen,white,lightgreen);
+      color: #333;
+    }
+
+    header {
+      background-color: #71b571;
+      color: black;
+      padding: 2rem;
+      text-align: center;
+      /*border: 3px solid grey;*/
+    }
+
+    header img{
+      max-height: 100px;
+      max-width: 50px;
+    }
+    header img:hover {
+     transform: scale(1.2);
+    }
+    h1 {
+      margin: 0;
+      font-size: 2.5rem;
+    }
+
+    .food-section {
+      padding: 2rem;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .food-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 2rem;
+    }
+
+    .food-card {
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      overflow: hidden;
+      transition: transform 0.2s ease;
+      border: 3px solid grey;
+    }
+
+    .food-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .food-card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .food-card h3 {
+      margin: 0;
+      padding: 1rem;
+      background-color: #fff;
+      font-size: 1.2rem;
+    }
+
+    .food-card p {
+      padding: 0 1rem 1rem;
+      font-size: 0.95rem;
+      line-height: 1.5;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Explore the Flavors of Nigeria</h1>
+    <p>Discover the richness of Nigerian cuisine, one dish at a time.</p>
+    <a href="index.html"><img src="Back_Arrow.svg.png"></a>
+  </header>
+
+  <section class="food-section">
+    <div class="food-grid">
+
+      <div class="food-card">
+        <img src="360_F_1057151655_K3GwQwoGKVSkVTM88tEhVbNbaq5AsSfz.jpg" alt="Jollof Rice">
+        <h3>Jollof Rice</h3>
+        <p>A spicy and flavorful rice dish made with tomatoes, peppers, and a blend of rich spices. A West African favorite!</p>
+      </div>
+
+      <div class="food-card">
+        <img src="IMG_4534-683x1024.jpeg" alt="Egusi Soup">
+        <h3>Egusi Soup</h3>
+        <p>A thick soup made from melon seeds, spinach, and assorted meats. Often served with pounded yam or fufu.</p>
+      </div>
+
+      <div class="food-card">
+        <img src="suya-beef-served-with-a-bowl-of-spicy-nutty-rub.jpg" alt="Suya">
+        <h3>Suya</h3>
+        <p>Grilled spicy meat skewers popular in Northern Nigeria, typically served with onions and spicy pepper mix.</p>
+      </div>
+
+      <div class="food-card">
+        <img src="savingpng-19.webp" alt="Moi Moi">
+        <h3>Moi Moi</h3>
+        <p>A steamed bean pudding made with blended beans, peppers, onions, and spices—nutritious and delicious.</p>
+      </div>
+
+      <div class="food-card">
+        <img src="il_fullxfull.5083703609_okib.jpg" alt="Kilishi">
+        <h3>Kilishi</h3>
+        <p> Nigerian beef jerky, a spicy and savory snack originating from Hausaland, a region in Northern Nigeria and Southern Niger.</p>
+      </div>
+
+      <div class="food-card">
+        <img src="Àbàchà.jpg" alt="Igbo Cuisine">
+        <h3>Abacha</h3>
+        <p>A popular dish in Igbo cuisine, originating from southeastern Nigeria. It's made from dried shredded cassava, which is soaked and then combined with a variety of ingredients like palm oil, ugba (a type of seed), crayfish, and spices.</p>
+      </div>
+
+    </div>
+  </section>
+
+</body>
+</html>
